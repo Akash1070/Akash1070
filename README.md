@@ -19,7 +19,7 @@
 <br/>
 
 ![Profile Views](https://img.shields.io/badge/Profile%20Views-0b2e14?style=flat-square&labelColor=0b2e14&color=0b2e14)
-[![Website](https://img.shields.io/badge/Website-unfoldlogic.blog-0b2e14?style=flat-square&labelColor=0b2e14&logo=google-chrome&logoColor=34d399)](https://unfoldlogic.blog)
+[![Website](https://img.shields.io/badge/Website-unfoldlogic.in-0b2e14?style=flat-square&labelColor=0b2e14&logo=google-chrome&logoColor=34d399)](https://unfoldlogic.in)
 &nbsp;
 [![RaiseEquity](https://img.shields.io/badge/RaiseEquity-raisequity.com-0b2e14?style=flat-square&labelColor=0b2e14&logo=graphql&logoColor=34d399)](https://raisequity.com)
 &nbsp;
