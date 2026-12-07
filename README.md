@@ -45,7 +45,7 @@
 
 I'm a **Web2 + Web3 product builder, founder, and technical consultant** taking decentralized protocols and applications from idea → architecture → production — shipping real, production-grade products that people actually need rather than throwaway demos.
 
-As founder of **[Unfold Logic](https://unfoldlogic.blog)**, I work with early-stage and high-growth Web3 teams across **token infrastructure, fundraising architecture, launchpads, auditing coordination, and high-performance trading systems**. If it touches a chain and has to survive real users and capital, that's my playground.
+As founder of **[Unfold Logic](https://www.unfoldlogic.in)**, I work with early-stage and high-growth Web3 teams across **token infrastructure, fundraising architecture, launchpads, auditing coordination, and high-performance trading systems**. If it touches a chain and has to survive real users and capital, that's my playground.
 
 I also operate:
 - **[RaiseEquity](https://raisequity.com)** — Web3 fundraising & investor matchmaking network connecting founders with active crypto VCs and angel syndicates.
@@ -70,7 +70,7 @@ Over the last 4+ years, I've shipped **17+ production dApps**, worked with **53+
 &nbsp;
 [![Email Akash](https://img.shields.io/badge/Email-8093akash%40gmail.com-0b2e14?style=for-the-badge&logo=gmail&logoColor=34d399)](mailto:8093akash@gmail.com)
 &nbsp;
-[![Unfold Logic Advisory](https://img.shields.io/badge/Advisory-Unfold_Logic_%E2%86%97-15803d?style=for-the-badge&logo=google-chrome&logoColor=white)](https://unfoldlogic.blog)
+[![Unfold Logic Advisory](https://img.shields.io/badge/Advisory-Unfold_Logic_%E2%86%97-15803d?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.unfoldlogic.in)
 
 </div>
 
@@ -166,13 +166,13 @@ Pre-launch security reviews, contract vetting, and audit coordination so product
 
 </div>
 
-[![Product Strategy](https://img.shields.io/badge/PRODUCT_STRATEGY-166534?style=for-the-badge)](https://unfoldlogic.blog)
+[![Product Strategy](https://img.shields.io/badge/PRODUCT_STRATEGY-166534?style=for-the-badge)](https://www.unfoldlogic.in)
 [![Fundraising](https://img.shields.io/badge/FUNDRAISING-166534?style=for-the-badge)](https://raisequity.com)
-[![Tokenomics](https://img.shields.io/badge/TOKENOMICS-166534?style=for-the-badge)](https://unfoldlogic.blog)
+[![Tokenomics](https://img.shields.io/badge/TOKENOMICS-166534?style=for-the-badge)](https://www.unfoldlogic.in)
 [![Marketing](https://img.shields.io/badge/MARKETING-166534?style=for-the-badge)](https://yourweb3guy.com)
 [![PR](https://img.shields.io/badge/PR-166534?style=for-the-badge)](https://yourweb3guy.com)
 [![Community](https://img.shields.io/badge/COMMUNITY-166534?style=for-the-badge)](https://t.me/Akash_kumar107)
-[![Audit Coordination](https://img.shields.io/badge/AUDIT_COORDINATION-166534?style=for-the-badge)](https://unfoldlogic.blog)
+[![Audit Coordination](https://img.shields.io/badge/AUDIT_COORDINATION-166534?style=for-the-badge)](https://www.unfoldlogic.in)
 [![Research & Writing](https://img.shields.io/badge/RESEARCH_%26_WRITING-166534?style=for-the-badge)](https://akashkumarjha.substack.com/)
 
 </td>
@@ -214,7 +214,7 @@ Pre-launch security reviews, contract vetting, and audit coordination so product
 
 | Product / Venture | What it is | Link |
 |---|---|---|
-| **Unfold Logic** | Web3 product studio & technical consultancy | [unfoldlogic.blog](https://unfoldlogic.blog) |
+| **Unfold Logic** | Web3 product studio & technical consultancy | [unfoldlogic.in](https://www.unfoldlogic.in) |
 | **RaiseEquity** | Web3 fundraising & investor matchmaking platform | [raisequity.com](https://raisequity.com) |
 | **Hire in Crypto** | Web3 hiring & talent community | [hireincrypto.com](https://hireincrypto.com) |
 | **YourWeb3Guy** | Long-form research, writing & Web3 insights | [yourweb3guy.com](https://yourweb3guy.com) |
